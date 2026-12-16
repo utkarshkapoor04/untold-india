@@ -1,0 +1,48 @@
+# ---- Secrets: never commit these ----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials*.json
+*api_key*
+*apikey*
+*token*.json
+
+# ---- Temporary and system files ----
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Python / Node working folders ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+
+# ---- Editor settings ----
+.vscode/
+.idea/
+
+# ---- Large media (too big for git; back these up separately) ----
+generated-videos/**/*.mp4
+generated-videos/**/*.mov
+edits/**/*.mp4
+edits/**/*.mov
+exports/**/*.mp4
+exports/**/*.mov
+voiceovers/**/*.wav
+audio/**/*.wav
+
+# ---- Video-editor cache files ----
+*.cache
+*proxy*/
+render-cache/
